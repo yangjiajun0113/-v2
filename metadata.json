@@ -1,0 +1,5 @@
+{
+  "name": "Bubu Ledger",
+  "description": "A fully offline, mobile-first accounting application featuring expense tracking, income logging, and data visualization with charts. Uses local storage for data persistence.",
+  "requestFramePermissions": []
+}
